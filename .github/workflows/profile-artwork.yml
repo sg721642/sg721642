@@ -7,6 +7,7 @@ on:
       - main
     paths:
       - ".github/workflows/profile-artwork.yml"
+      - "scripts/generate_profile_animations.py"
 
 permissions:
   contents: write
@@ -39,7 +40,7 @@ jobs:
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add assets/profile-hero.gif assets/sov-opt.gif assets/hiperpulse.gif assets/oceanembed.gif assets/uidai-risk.gif assets/exodetect.gif
+          git add assets/profile-hero.gif assets/sov-opt.gif assets/hiperpulse.gif assets/oceanembed.gif assets/uidai-risk.gif assets/exodetect.gif assets/newgenhealthai.gif assets/orbit.gif assets/contextguard.gif
           if git diff --cached --quiet; then
             echo "No generated artwork changes."
             exit 0
