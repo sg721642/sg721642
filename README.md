@@ -203,18 +203,18 @@ An adaptive risk engine that combines behavioral, device, network, and transacti
 
 <div align="center">
 
-<img width="49%" src="https://github-readme-stats.vercel.app/api?username=sg721642&show_icons=true&hide_border=true&theme=tokyonight&rank_icon=percentile" alt="GitHub profile statistics" />
-<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=sg721642&layout=compact&hide_border=true&theme=tokyonight&langs_count=8" alt="Most used languages" />
+<table>
+<tr>
+<td width="50%" valign="top">
+<img src="https://github-readme-stats.vercel.app/api?username=sg721642&show_icons=true&hide_border=true&theme=tokyonight&rank_icon=percentile&card_width=420" alt="GitHub profile statistics" width="100%" />
+</td>
+<td width="50%" valign="top">
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=sg721642&layout=compact&hide_border=true&theme=tokyonight&langs_count=5&hide=Jupyter%20Notebook,Mathematical%20Programming%20System,TeX,HTML,CSS&card_width=420" alt="Most used programming languages, excluding notebooks and data-file formats" width="100%" />
+</td>
+</tr>
+</table>
 
-<img width="70%" src="https://streak-stats.demolab.com?user=sg721642&theme=tokyonight&hide_border=true" alt="GitHub contribution streak" />
-
-<img width="95%" src="https://github-readme-activity-graph.vercel.app/graph?username=sg721642&theme=tokyo-night&hide_border=true&area=true" alt="GitHub contribution activity graph" />
-
-<a href="https://github.com/ryo-ma/github-profile-trophy">
-  <img width="95%" src="https://github-profile-trophy.vercel.app/?username=sg721642&theme=tokyonight&no-frame=true&no-bg=true&row=1&column=7" alt="GitHub trophies" />
-</a>
-
-</div>
+<img src="https://streak-stats.demolab.com?user=sg721642&theme=tokyonight&hide_border=true" alt="GitHub contribution streak" width="78%" />
 
 ### Contribution snake
 
@@ -225,6 +225,8 @@ An adaptive risk engine that combines behavioral, device, network, and transacti
     <img alt="Animated GitHub contribution snake" src="https://raw.githubusercontent.com/sg721642/sg721642/output/github-contribution-grid-snake.svg" width="100%" />
   </picture>
 </p>
+
+</div>
 
 ## 07 / Education
 
