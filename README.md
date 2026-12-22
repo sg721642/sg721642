@@ -81,6 +81,8 @@ A CNN-based framework reconstructing temperature profiles across 15 depth levels
 
 ### 🩺 [NewGenHealthAI](https://github.com/sg721642/NewGenHealthAI)
 
+<img src="https://raw.githubusercontent.com/sg721642/sg721642/main/assets/newgenhealthai.gif" width="100%" alt="Animated safe healthcare AI intake, privacy and guardrails visual" />
+
 **Safety-first educational healthcare AI prototype**
 
 A full-stack capstone exploring bounded conversational intake, deterministic emergency red-flag screening, privacy controls, and fail-closed specialist-model gates.
@@ -132,6 +134,8 @@ A full-stack analysis app using Box Least Squares transit extraction and a Rando
 
 ### 🤖 [ORBIT — Community Operations](https://github.com/sg721642/orbit-agent-community)
 
+<img src="https://raw.githubusercontent.com/sg721642/sg721642/main/assets/orbit.gif" width="100%" alt="Animated multi-agent community operations network visual" />
+
 **Multi-agent platform for technology communities**
 
 An AgentField + Gemini powered system for community onboarding, moderation, event discovery, and human-in-the-loop workflows across five Indian cities.
@@ -142,6 +146,8 @@ An AgentField + Gemini powered system for community onboarding, moderation, even
 <td width="50%" valign="top">
 
 ### 🔐 [ContextGuard](https://github.com/sg721642/contextguard-bob-2026)
+
+<img src="https://raw.githubusercontent.com/sg721642/sg721642/main/assets/contextguard.gif" width="100%" alt="Animated behavioral identity trust and explainable risk shield visual" />
 
 **Continuous behavioral identity trust for banking**
 
