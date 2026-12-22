@@ -229,6 +229,14 @@ I’m interested in thoughtful conversations around AI/ML engineering, research,
 <a href="https://github.com/sg721642">
   <img src="https://img.shields.io/badge/GitHub-Explore%20my%20work-181717?style=for-the-badge&logo=github" alt="GitHub" />
 </a>
+<a href="https://www.linkedin.com/in/satyam-gupta-2a1021324/">
+  <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
+</a>
+<a href="mailto:sg721642@gmail.com">
+  <img src="https://img.shields.io/badge/Email-Contact%20me-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
+</a>
+
+<p><sub>sg721642@gmail.com · LinkedIn · GitHub</sub></p>
 
 </div>
 
