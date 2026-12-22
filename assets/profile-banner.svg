@@ -1,47 +1,32 @@
-<?xml version="1.0" encoding="UTF-8"?>
-<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="340" viewBox="0 0 1200 340" role="img" aria-labelledby="title desc">
-  <title id="title">Satyam Gupta — AI and Machine Learning</title>
-  <desc id="desc">A dark navy technology banner with cyan and violet orbital lines, a neural network motif, and the name Satyam Gupta.</desc>
-  <defs>
-    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
-      <stop offset="0" stop-color="#07111f"/>
-      <stop offset="0.55" stop-color="#101c33"/>
-      <stop offset="1" stop-color="#17152f"/>
-    </linearGradient>
-    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0">
-      <stop offset="0" stop-color="#38bdf8"/>
-      <stop offset="0.52" stop-color="#818cf8"/>
-      <stop offset="1" stop-color="#c084fc"/>
-    </linearGradient>
-    <radialGradient id="glowA"><stop offset="0" stop-color="#2563eb" stop-opacity=".42"/><stop offset="1" stop-color="#2563eb" stop-opacity="0"/></radialGradient>
-    <radialGradient id="glowB"><stop offset="0" stop-color="#a855f7" stop-opacity=".28"/><stop offset="1" stop-color="#a855f7" stop-opacity="0"/></radialGradient>
-    <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse"><path d="M32 0H0V32" fill="none" stroke="#94a3b8" stroke-opacity=".09" stroke-width="1"/></pattern>
-    <filter id="soft"><feGaussianBlur stdDeviation="22"/></filter>
-  </defs>
-  <rect width="1200" height="340" rx="26" fill="url(#bg)"/>
-  <rect width="1200" height="340" rx="26" fill="url(#grid)"/>
-  <ellipse cx="910" cy="45" rx="330" ry="210" fill="url(#glowA)" filter="url(#soft)"/>
-  <ellipse cx="1080" cy="310" rx="300" ry="190" fill="url(#glowB)" filter="url(#soft)"/>
-  <g opacity=".85" fill="none" stroke="url(#accent)">
-    <path d="M770 60 C900 -20 1060 18 1120 126 S1100 300 960 292 810 222 840 142 1010 56 1090 114" stroke-width="2" opacity=".55"/>
-    <path d="M800 22 C930 88 1010 190 1180 208" stroke-width="1.5" opacity=".35"/>
-    <path d="M760 280 C900 210 1020 250 1150 320" stroke-width="1.5" opacity=".35"/>
-  </g>
-  <g stroke="#7dd3fc" stroke-width="1.5" opacity=".75" fill="#0f1f36">
-    <path d="M895 105L1000 70L1090 130L1040 232L930 250L850 178Z" fill="none" opacity=".65"/>
-    <path d="M895 105L930 250M1000 70L1040 232M1090 130L850 178" fill="none" opacity=".45"/>
-    <circle cx="895" cy="105" r="7"/><circle cx="1000" cy="70" r="8"/><circle cx="1090" cy="130" r="6"/>
-    <circle cx="1040" cy="232" r="8"/><circle cx="930" cy="250" r="6"/><circle cx="850" cy="178" r="7"/>
-  </g>
-  <g fill="#e2e8f0" font-family="Inter,Segoe UI,Arial,sans-serif">
-    <text x="76" y="72" font-size="15" letter-spacing="4" fill="#7dd3fc" font-weight="700">ENGINEERING INTELLIGENCE</text>
-    <text x="72" y="158" font-size="62" font-weight="800" letter-spacing="-2">SATYAM GUPTA</text>
-    <rect x="76" y="184" width="112" height="4" rx="2" fill="url(#accent)"/>
-    <text x="76" y="228" font-size="25" font-weight="600" fill="#cbd5e1">AI  /  MACHINE LEARNING  /  DEEP LEARNING</text>
-    <text x="76" y="270" font-size="17" fill="#94a3b8">RGIPT  ·  Integrated Dual Degree  ·  CSE + Artificial Intelligence</text>
-  </g>
-  <g fill="#67e8f9" opacity=".85">
-    <circle cx="730" cy="72" r="2"/><circle cx="750" cy="100" r="1.6"/><circle cx="720" cy="260" r="2"/><circle cx="1145" cy="54" r="2"/><circle cx="1165" cy="270" r="1.5"/>
-  </g>
-  <rect x="1" y="1" width="1198" height="338" rx="25" fill="none" stroke="#93c5fd" stroke-opacity=".24"/>
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="360" viewBox="0 0 1200 360" role="img" aria-labelledby="title desc">
+<title id="title">Satyam Gupta — AI Engineering and Research</title>
+<desc id="desc">Animated midnight-blue neural network with orbiting cyan and violet nodes and Satyam Gupta's name.</desc>
+<defs>
+<linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#050b18"/><stop offset=".55" stop-color="#0b1830"/><stop offset="1" stop-color="#17102f"/></linearGradient>
+<linearGradient id="titleGrad" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#f8fbff"/><stop offset=".48" stop-color="#9deaff"/><stop offset="1" stop-color="#c4a7ff"/></linearGradient>
+<linearGradient id="strokeGrad"><stop offset="0" stop-color="#22d3ee"/><stop offset=".55" stop-color="#6485ff"/><stop offset="1" stop-color="#c084fc"/></linearGradient>
+<radialGradient id="coreGlow"><stop offset="0" stop-color="#55dcff" stop-opacity=".58"/><stop offset=".45" stop-color="#4f46e5" stop-opacity=".2"/><stop offset="1" stop-color="#0b1020" stop-opacity="0"/></radialGradient>
+<pattern id="grid" width="34" height="34" patternUnits="userSpaceOnUse"><path d="M34 0H0V34" fill="none" stroke="#8dbbff" stroke-opacity=".075"/></pattern>
+<filter id="glow" x="-80%" y="-80%" width="260%" height="260%"><feGaussianBlur stdDeviation="5" result="blur"/><feMerge><feMergeNode in="blur"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+<filter id="softGlow" x="-80%" y="-80%" width="260%" height="260%"><feGaussianBlur stdDeviation="24"/></filter>
+</defs>
+<rect width="1200" height="360" rx="24" fill="url(#bg)"/><rect width="1200" height="360" rx="24" fill="url(#grid)"/>
+<ellipse cx="930" cy="176" rx="280" ry="235" fill="#1d4ed8" opacity=".2" filter="url(#softGlow)"><animate attributeName="opacity" values=".12;.27;.12" dur="5s" repeatCount="indefinite"/></ellipse>
+<ellipse cx="1070" cy="290" rx="230" ry="180" fill="#9333ea" opacity=".16" filter="url(#softGlow)"><animate attributeName="opacity" values=".1;.24;.1" dur="6s" repeatCount="indefinite"/></ellipse>
+<g opacity=".25" stroke="#60a5fa" stroke-width="1"><path d="M620 24V336M660 24V336M700 24V336M740 24V336M780 24V336M820 24V336M860 24V336M900 24V336M940 24V336M980 24V336M1020 24V336M1060 24V336M1100 24V336M1140 24V336"/><path d="M620 54H1180M620 94H1180M620 134H1180M620 174H1180M620 214H1180M620 254H1180M620 294H1180"/></g>
+<g transform="translate(920 178)" fill="none" stroke="url(#strokeGrad)" stroke-width="2" opacity=".72"><ellipse rx="190" ry="88" transform="rotate(-28)"/><ellipse rx="150" ry="118" transform="rotate(38)" opacity=".72"/><ellipse rx="112" ry="154" transform="rotate(73)" opacity=".58"/><g><animateTransform attributeName="transform" type="rotate" from="0" to="360" dur="30s" repeatCount="indefinite"/><path d="M-180 0A180 76 0 0 1 180 0" stroke="#67e8f9" stroke-width="4" stroke-linecap="round" stroke-dasharray="30 22" filter="url(#glow)"/><circle cx="180" cy="0" r="7" fill="#67e8f9" stroke="none" filter="url(#glow)"/><circle cx="-180" cy="0" r="4" fill="#c4b5fd" stroke="none"/></g></g>
+<circle cx="920" cy="178" r="165" fill="url(#coreGlow)"><animate attributeName="r" values="145;175;145" dur="4s" repeatCount="indefinite"/></circle>
+<g stroke="#38bdf8" stroke-opacity=".42" stroke-width="1.5" fill="none"><path d="M805 112L882 77L957 106L1026 79L1082 137L1047 220L970 260L885 244L805 190Z"/><path d="M805 112L970 260M882 77L885 244M957 106L1047 220M1026 79L805 190M1082 137L885 244"/><path d="M805 112L957 106L970 260M882 77L1047 220L885 244"/></g>
+<g fill="#7dd3fc" filter="url(#glow)"><circle cx="805" cy="112" r="5"><animate attributeName="r" values="4;7;4" dur="2.2s" repeatCount="indefinite"/></circle><circle cx="882" cy="77" r="5"><animate attributeName="opacity" values=".4;1;.4" dur="2.6s" repeatCount="indefinite"/></circle><circle cx="957" cy="106" r="6"><animate attributeName="r" values="4;7;4" dur="1.8s" repeatCount="indefinite"/></circle><circle cx="1026" cy="79" r="4"><animate attributeName="opacity" values=".35;1;.35" dur="2.4s" repeatCount="indefinite"/></circle><circle cx="1082" cy="137" r="6"><animate attributeName="r" values="4;8;4" dur="2s" repeatCount="indefinite"/></circle><circle cx="1047" cy="220" r="5"><animate attributeName="opacity" values=".3;1;.3" dur="2.8s" repeatCount="indefinite"/></circle><circle cx="970" cy="260" r="6"><animate attributeName="r" values="4;7;4" dur="2.1s" repeatCount="indefinite"/></circle><circle cx="885" cy="244" r="4"><animate attributeName="opacity" values=".3;1;.3" dur="2.5s" repeatCount="indefinite"/></circle></g>
+<g transform="translate(920 178)"><circle r="48" fill="#07172c" stroke="#67e8f9" stroke-width="2" filter="url(#glow)"/><circle r="34" fill="none" stroke="#818cf8" stroke-width="1.5" stroke-dasharray="5 7"><animateTransform attributeName="transform" type="rotate" from="0" to="360" dur="12s" repeatCount="indefinite"/></circle><path d="M-20 -2L-8 -15L5 -8L20 -18M-20 -2L-5 12L10 5L21 18M-8 -15L-5 12M5 -8L10 5" fill="none" stroke="#a5f3fc" stroke-width="2" stroke-linecap="round"/><g fill="#67e8f9"><circle cx="-20" cy="-2" r="4"/><circle cx="-8" cy="-15" r="4"/><circle cx="5" cy="-8" r="4"/><circle cx="20" cy="-18" r="4"/><circle cx="-5" cy="12" r="4"/><circle cx="10" cy="5" r="4"/><circle cx="21" cy="18" r="4"/></g></g>
+<g fill="#a5f3fc"><circle cx="700" cy="73" r="2"><animateMotion dur="5s" repeatCount="indefinite" path="M0 0 Q90 30 150 90"/></circle><circle cx="1120" cy="285" r="2.5"><animateMotion dur="6s" repeatCount="indefinite" path="M0 0 Q-70 -80 -150 -120"/></circle><circle cx="760" cy="290" r="2"><animate attributeName="opacity" values=".1;1;.1" dur="3s" repeatCount="indefinite"/></circle><circle cx="1140" cy="68" r="2"><animate attributeName="opacity" values="1;.1;1" dur="2.5s" repeatCount="indefinite"/></circle></g>
+<rect x="34" y="34" width="570" height="292" rx="20" fill="#061226" fill-opacity=".76" stroke="#4b83c7" stroke-opacity=".48"/>
+<rect x="58" y="62" width="48" height="48" rx="13" fill="#102e52" stroke="#38bdf8" stroke-width="1.5"/><text x="82" y="92" text-anchor="middle" fill="#dff8ff" font-family="Arial,sans-serif" font-weight="700" font-size="18">SG</text>
+<text x="125" y="91" fill="#70d9ff" font-family="Arial,sans-serif" font-weight="700" font-size="14" letter-spacing="3">AI SYSTEMS  /  RESEARCH  /  ENGINEERING</text>
+<text x="58" y="177" fill="url(#titleGrad)" font-family="Arial,sans-serif" font-size="61" font-weight="800" letter-spacing="-2">SATYAM GUPTA</text>
+<rect x="60" y="197" width="180" height="4" rx="2" fill="#22d3ee"><animate attributeName="width" values="120;220;120" dur="4s" repeatCount="indefinite"/></rect><rect x="240" y="197" width="72" height="4" rx="2" fill="#a78bfa"/>
+<text x="60" y="239" fill="#d4e5f7" font-family="Arial,sans-serif" font-size="21" font-weight="600">AI  •  MACHINE LEARNING  •  DEEP LEARNING</text>
+<text x="60" y="278" fill="#8da9c9" font-family="Arial,sans-serif" font-size="17">RGIPT  |  B.Tech CSE + M.Tech Artificial Intelligence</text>
+<text x="60" y="305" fill="#5cccf2" font-family="Arial,sans-serif" font-size="12" letter-spacing="2">BUILDING INTELLIGENT SYSTEMS, FROM RESEARCH TO REALITY</text>
+<rect x="1" y="1" width="1198" height="358" rx="23" fill="none" stroke="#8ac8ff" stroke-opacity=".38"/>
 </svg>
