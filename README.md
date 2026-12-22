@@ -1,7 +1,9 @@
 
 <div align="center">
 
-<img src="https://raw.githubusercontent.com/sg721642/sg721642/main/assets/profile-banner.svg" width="100%" alt="Satyam Gupta — AI, Machine Learning and Deep Learning" />
+<img src="https://raw.githubusercontent.com/sg721642/sg721642/main/assets/profile-hero.gif" width="100%" alt="Animated Satyam Gupta AI engineering banner" />
+
+<sub><a href="https://github.com/sg721642/sg721642/blob/main/assets/profile-banner.svg">Open static banner artwork</a></sub>
 
 <a href="https://readme-typing-svg.demolab.com">
   <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=20&pause=950&color=67E8F9&center=true&vCenter=true&width=900&lines=AI+%26+ML+Engineering;Deep+Learning+Research;Agentic+Systems+%7C+Applied+AI;From+first-principles+models+to+real+products" alt="Animated typing: AI and ML engineering, deep learning research, agentic systems and applied AI" />
@@ -38,6 +40,8 @@ I work at the intersection of machine learning research and software engineering
 
 ### 🌊 [SOV-OPT](https://github.com/sg721642/sov-opt-mrpl-26119)
 
+<img src="https://raw.githubusercontent.com/sg721642/sg721642/main/assets/sov-opt.gif" width="100%" alt="Animated numerical optimization and solver network" />
+
 **Sovereign Numerical Optimization Core · SIH 2026 / MRPL PS 26119**
 
 A from-first-principles mathematical optimization engine for industrial planning. Includes LP/MILP solvers, a numerical trust layer, verifiable Trust Passports, and a web-based optimization workstation.
@@ -51,6 +55,8 @@ A from-first-principles mathematical optimization engine for industrial planning
 <td width="50%" valign="top">
 
 ### 💓 [HiperPulse](https://github.com/sg721642/hiperpulse)
+
+<img src="https://raw.githubusercontent.com/sg721642/sg721642/main/assets/hiperpulse.gif" width="100%" alt="Animated pulse signal and evidence visualization" />
 
 **Explainable camera pulse-signal intelligence**
 
@@ -69,6 +75,8 @@ An evidence-first browser prototype that processes camera-derived RGB signals, a
 <td width="50%" valign="top">
 
 ### 🌐 [OceanEmbed](https://github.com/sg721642/OceanEmbed)
+
+<img src="https://raw.githubusercontent.com/sg721642/sg721642/main/assets/oceanembed.gif" width="100%" alt="Animated ocean depth reconstruction visualization" />
 
 **Satellite-to-subsurface ocean temperature reconstruction**
 
@@ -99,6 +107,8 @@ A full-stack capstone exploring bounded conversational intake, deterministic eme
 
 ### 🛡️ [UIDAI Aadhaar Risk Intelligence](https://github.com/sg721642/UIDAI-Aadhaar-Risk-Intelligence)
 
+<img src="https://raw.githubusercontent.com/sg721642/sg721642/main/assets/uidai-risk.gif" width="100%" alt="Animated regional anomaly radar visualization" />
+
 **Privacy-conscious regional anomaly intelligence**
 
 Combines Isolation Forest, Dense Autoencoder, LSTM temporal modelling, and spatial-neighbour analysis on aggregated update counts — without processing individual Aadhaar numbers or personal data.
@@ -112,6 +122,8 @@ Combines Isolation Forest, Dense Autoencoder, LSTM temporal modelling, and spati
 <td width="50%" valign="top">
 
 ### 🪐 [ExoDetect AI](https://github.com/sg721642/ExoDetect-AI)
+
+<img src="https://raw.githubusercontent.com/sg721642/sg721642/main/assets/exodetect.gif" width="100%" alt="Animated Kepler exoplanet transit visualization" />
 
 **Kepler light-curve exoplanet detection**
 
