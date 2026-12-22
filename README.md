@@ -3,7 +3,6 @@
 
 <img src="https://raw.githubusercontent.com/sg721642/sg721642/main/assets/profile-hero.gif" width="100%" alt="Animated Satyam Gupta AI engineering banner" />
 
-<sub><a href="https://github.com/sg721642/sg721642/blob/main/assets/profile-banner.svg">Open static banner artwork</a></sub>
 
 <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=20&pause=950&color=67E8F9&center=true&vCenter=true&width=900&lines=AI+%26+ML+Engineering;Deep+Learning+Research;Agentic+Systems+%7C+Applied+AI;From+first-principles+models+to+real+products" alt="Animated typing: AI and ML engineering, deep learning research, agentic systems and applied AI" />
 
