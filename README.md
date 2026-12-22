@@ -5,14 +5,7 @@
 
 <sub><a href="https://github.com/sg721642/sg721642/blob/main/assets/profile-banner.svg">Open static banner artwork</a></sub>
 
-<a href="https://readme-typing-svg.demolab.com">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=20&pause=950&color=67E8F9&center=true&vCenter=true&width=900&lines=AI+%26+ML+Engineering;Deep+Learning+Research;Agentic+Systems+%7C+Applied+AI;From+first-principles+models+to+real+products" alt="Animated typing: AI and ML engineering, deep learning research, agentic systems and applied AI" />
-</a>
-
-<p>
-  <img src="https://komarev.com/ghpvc/?username=sg721642&style=for-the-badge&color=2563eb&label=PROFILE+VIEWS" alt="Profile views" />
-  <img src="https://img.shields.io/github/followers/sg721642?style=for-the-badge&logo=github&label=FOLLOWERS&color=7c3aed" alt="GitHub followers" />
-</p>
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=20&pause=950&color=67E8F9&center=true&vCenter=true&width=900&lines=AI+%26+ML+Engineering;Deep+Learning+Research;Agentic+Systems+%7C+Applied+AI;From+first-principles+models+to+real+products" alt="Animated typing: AI and ML engineering, deep learning research, agentic systems and applied AI" />
 
 ### AI / ML Engineering · Deep Learning Research · Full-Stack AI Systems
 
