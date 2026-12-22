@@ -145,3 +145,67 @@ card("pulse","HIPERPULSE","SIGNAL INTEGRITY • EVIDENCE FIRST","hiperpulse.gif"
 card("ocean","OCEANEMBED","SATELLITE DATA • DEPTH RECONSTRUCTION","oceanembed.gif")
 card("radar","UIDAI RISK INTELLIGENCE","SPATIOTEMPORAL ANOMALY SIGNALS","uidai-risk.gif")
 card("exo","EXODETECT AI","KEPLER LIGHT CURVES • TRANSIT ANALYSIS","exodetect.gif")
+
+
+def extra_card(kind, title, subtitle, filename):
+    w,h=640,180; frames=[]
+    colors={
+        "health":(77,226,190),
+        "orbit":(154,132,255),
+        "guard":(255,174,92)
+    }
+    ac=colors[kind]
+    for f in range(N_CARD):
+        t=f/N_CARD; im=canvas(w,h); d=ImageDraw.Draw(im,"RGBA")
+        d.rounded_rectangle((18,18,365,162),radius=18,fill=(5,17,35,238),outline=(*ac,110),width=1)
+        d.text((40,43),title,font=FB(27),fill=(232,244,255))
+        d.text((41,84),subtitle,font=FR(14),fill=(150,182,215))
+        d.text((41,127),"RESEARCH  •  ENGINEERING  •  VERIFIED WORK",font=FM(9),fill=ac)
+        if kind=="health":
+            cx,cy=510,88
+            # A non-clinical AI cognition / safety-gate motif
+            d.ellipse((cx-78,cy-65,cx+78,cy+65),outline=(*ac,100),width=2)
+            d.ellipse((cx-58,cy-47,cx+58,cy+47),outline=(111,160,255,130),width=2)
+            d.rounded_rectangle((cx-23,cy-23,cx+23,cy+23),radius=10,fill=(9,35,55,240),outline=(*ac,235),width=3)
+            d.line((cx-12,cy,cx+12,cy),fill=(*ac,255),width=4)
+            d.line((cx,cy-12,cx,cy+12),fill=(*ac,255),width=4)
+            for i,(x,y) in enumerate([(416,48),(453,135),(565,43),(600,116),(520,30)]):
+                r=4+int(2*(.5+.5*math.sin(t*math.tau+i)))
+                d.line((cx,cy,x,y),fill=(*ac,100),width=2)
+                d.ellipse((x-r,y-r,x+r,y+r),fill=(*ac,230))
+            # moving signal pulse around the safety ring
+            a=t*math.tau; px=cx+78*math.cos(a); py=cy+65*math.sin(a)
+            d.ellipse((px-7,py-7,px+7,py+7),fill=(220,255,247,255))
+        elif kind=="orbit":
+            cx,cy=510,90
+            nodes=[(cx,cy),(cx-82,cy-42),(cx+82,cy-44),(cx-80,cy+48),(cx+82,cy+48)]
+            for i in range(1,5):
+                d.line((nodes[0][0],nodes[0][1],nodes[i][0],nodes[i][1]),fill=(*ac,130),width=2)
+            for x,y in nodes[1:]:
+                d.ellipse((x-20,y-20,x+20,y+20),fill=(11,27,52,255),outline=(*ac,230),width=2)
+                d.ellipse((x-7,y-7,x+7,y+7),fill=(*ac,230))
+            d.ellipse((cx-29,cy-29,cx+29,cy+29),fill=(9,31,58,255),outline=(95,232,255,245),width=3)
+            d.text((cx,cy),"AI",font=FB(17),fill=(230,250,255),anchor="mm")
+            a=t*math.tau
+            px=cx+100*math.cos(a); py=cy+68*math.sin(a)
+            d.ellipse((px-7,py-7,px+7,py+7),fill=(224,214,255,255))
+            d.arc((cx-118,cy-78,cx+118,cy+78),start=int(t*360)%360,end=int(t*360+225)%360,fill=(*ac,210),width=3)
+        else:
+            cx,cy=510,88
+            # Shield outline with a continuously sweeping radar
+            shield=[(cx,cy-70),(cx+67,cy-48),(cx+56,cy+20),(cx,cy+75),(cx-56,cy+20),(cx-67,cy-48),(cx,cy-70)]
+            d.line(shield,fill=(*ac,230),width=4,joint="curve")
+            d.ellipse((cx-42,cy-42,cx+42,cy+42),outline=(125,192,255,135),width=2)
+            a=t*math.tau
+            d.line((cx,cy,cx+58*math.cos(a),cy+58*math.sin(a)),fill=(255,221,160,245),width=3)
+            for i,(x,y) in enumerate([(cx-27,cy-18),(cx+25,cy-11),(cx+14,cy+28)]):
+                r=4+int(2*(.5+.5*math.sin(t*math.tau*2+i)))
+                d.ellipse((x-r,y-r,x+r,y+r),fill=(*ac,240))
+            d.line((cx-18,cy+2,cx-3,cy+17,cx+25,cy-17),fill=(220,255,247,240),width=4)
+        d.rounded_rectangle((1,1,w-2,h-2),radius=18,outline=(*ac,115),width=2)
+        frames.append(im.convert("RGB"))
+    save(frames,os.path.join(OUT,filename),100)
+
+extra_card("health","NEWGEN HEALTH AI","SAFE INTAKE • PRIVACY • GUARDRAILS","newgenhealthai.gif")
+extra_card("orbit","ORBIT AGENT COMMUNITY","MULTI-AGENT • HUMAN-IN-THE-LOOP","orbit.gif")
+extra_card("guard","CONTEXTGUARD","IDENTITY TRUST • EXPLAINABLE RISK","contextguard.gif")
